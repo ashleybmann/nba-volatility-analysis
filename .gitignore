@@ -1,0 +1,5 @@
+outputs/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+data/rolling_volatility.csv
