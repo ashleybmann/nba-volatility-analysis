@@ -3,3 +3,4 @@ outputs/
 __pycache__/
 *.pyc
 data/rolling_volatility.csv
+.DS_Store
